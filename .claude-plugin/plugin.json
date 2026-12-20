@@ -1,0 +1,26 @@
+{
+  "name": "threads-insights-skills",
+  "displayName": "Threads Insights - Automations.app",
+  "version": "1.0.0",
+  "description": "Threads analytics skills for post and account insights, follower growth, audience breakdowns, link attribution, content testing, and organic performance reporting.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/threads-insights-skills",
+  "supportUrl": "https://automations.app/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Threads Insights",
+    "Threads analytics",
+    "Meta Threads",
+    "post insights",
+    "audience analytics",
+    "organic social",
+    "content strategy",
+    "link attribution",
+    "agent skills"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "automations-threads-insights",
+  "description": "Threads Insights - Automations.app",
+  "owner": {
+    "name": "Automations.app"
+  },
+  "plugins": [
+    {
+      "name": "threads-insights-skills",
+      "source": ".",
+      "description": "Threads analytics skills for post and account insights, follower growth, audience breakdowns, link attribution, content testing, and organic performance reporting."
+    }
+  ]
+}
